@@ -13,6 +13,5 @@ Um jogo simples feito em linguagem C onde o jogador tenta advinhar o numero secr
 gcc jogo.c -o jogo
 
 ##como executar
-```bash
 ./jogo
 # GuessTheNumber
