@@ -15,3 +15,4 @@ gcc jogo.c -o jogo
 ##como executar
 ```bash
 ./jogo
+# GuessTheNumber
